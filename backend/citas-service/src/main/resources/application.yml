@@ -13,7 +13,7 @@ spring:
 
   datasource:
     url: ${CITAS_DB_URL:jdbc:mysql://localhost:3306/veterinaria_citas}
-    username: ${CITAS_DB_USER:vet_citas}
+    username: ${CITAS_DB_USER:root}
     password: ""
     driver-class-name: com.mysql.cj.jdbc.Driver
 
